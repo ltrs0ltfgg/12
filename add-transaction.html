@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyFlow - Новая транзакция</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="add-transaction.html">Добавить</a></li>
+                <li><a href="analytics.html">Аналитика</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Добавить транзакцию</h2>
+        <form id="transaction-form">
+            <div class="form-group">
+                <label>Тип:</label>
+                <select id="type" required>
+                    <option value="expense">Расход</option>
+                    <option value="income">Доход</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Сумма (₽):</label>
+                <input type="number" id="amount" step="0.01" required>
+            </div>
+            <div class="form-group">
+                <label>Категория:</label>
+                <input type="text" id="category" placeholder="Продукты, транспорт..." required>
+            </div>
+            <div class="form-group">
+                <label>Дата:</label>
+                <input type="date" id="date" required>
+            </div>
+            <div class="form-group">
+                <label>Комментарий:</label>
+                <textarea id="comment" rows="2"></textarea>
+            </div>
+            <button type="submit" class="btn">Сохранить</button>
+        </form>
+        <div id="message"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

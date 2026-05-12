@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyFlow - Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="add-transaction.html">Добавить</a></li>
+                <li><a href="analytics.html">Аналитика</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="balance-card">
+            <h2>Текущий баланс</h2>
+            <p id="balance">0.00 ₽</p>
+        </div>
+        <section class="transactions">
+            <h3>Последние операции</h3>
+            <ul id="transaction-list"></ul>
+            <button id="clear-data" class="btn">Очистить данные</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

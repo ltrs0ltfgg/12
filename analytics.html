@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyFlow - Аналитика</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="add-transaction.html">Добавить</a></li>
+                <li><a href="analytics.html">Аналитика</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Аналитика расходов</h2>
+        <canvas id="expenseChart" width="400" height="400"></canvas>
+        <h3>Динамика доходов/расходов</h3>
+        <canvas id="trendChart" width="600" height="300"></canvas>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
